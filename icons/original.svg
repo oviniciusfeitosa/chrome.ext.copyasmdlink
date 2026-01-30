@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 128 128" height="128" width="128">
+  <rect fill="#0f172a" rx="20" height="128" width="128"></rect>
+  <text fill="#60a5fa" font-weight="bold" font-size="72" font-family="monospace" y="78" x="20">[</text>
+  <text fill="#93c5fd" font-size="52" font-family="monospace" y="78" x="50">link</text>
+  <text fill="#60a5fa" font-weight="bold" font-size="72" font-family="monospace" y="78" x="100">]</text>
+  <text text-anchor="middle" fill="#94a3b8" font-size="36" font-family="monospace" y="110" x="64">(url)</text>
+</svg>

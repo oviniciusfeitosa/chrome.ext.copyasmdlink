@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Copy as Markdown Link - Options</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 16px;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 1.2rem; }
+    label { display: block; margin: 12px 0 4px; font-weight: 500; }
+    input, button {
+      padding: 8px 12px;
+      font-size: 1rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #0066cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+    button:hover { background: #0055aa; }
+    #status {
+      margin-top: 12px;
+      color: #2e7d32;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #555;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Copy as Markdown Link</h1>
+
+  <label for="shortcut">Keyboard shortcut:</label>
+  <input type="text" id="shortcut" placeholder="Alt+Shift+Y" />
+
+  <label>
+    <input type="checkbox" id="enabled" checked />
+    Enable extension
+  </label>
+
+  <button id="save">Save</button>
+  <div id="status"></div>
+
+  <div class="note">
+    Note: After changing the shortcut, you may need to go to<br>
+    <strong>brave://extensions/shortcuts</strong> and assign it manually.
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
